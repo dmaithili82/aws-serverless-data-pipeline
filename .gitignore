@@ -1,0 +1,40 @@
+# Terraform files
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+terraform.tfvars
+*.tfstate*
+*.tfvars.json
+*.tfplan
+.terraform.lock.hcl
+
+# AWS credentials
+*.pem
+*.key
+*.csv
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Lambda build artifacts
+package/
+build/
+dist/
+*.zip
+
+# IDE / system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Output and screenshots (optional)
+screenshots/*.tmp
