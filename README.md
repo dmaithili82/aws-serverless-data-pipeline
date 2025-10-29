@@ -76,8 +76,9 @@ GROUP BY product;
 
 | Step | Screenshot | Description |
 |------|-------------|--------------|
-| 1 | ![Lambda Trigger](screenshots/lambda_trigger.jpg) | S3 event trigger for Lambda |
-| 2 | ![Processed Data in S3](screenshots/processed_data_s3.jpg) | Cleaned CSV in processed bucket |
-| 3 | ![Athena Query Results](screenshots/athena_query.jpg) | Query results in Athena |
-| 4 | ![QuickSight Dashboard](screenshots/quicksight_dashboard.jpg) | Visualization in QuickSight |
+| 1 | ![Lambda Trigger](Screenshots/lambda_trigger.jpg) | S3 event trigger for Lambda |
+| 2 | ![Processed Data in S3](Screenshots/processed_data_s3.jpg) | Cleaned CSV in processed bucket |
+| 3 | ![Athena Query Results](Screenshots/athena_query.jpg) | Query results in Athena |
+| 4 | ![QuickSight Dashboard](Screenshots/quicksight_dashboard.jpg) | Visualization in QuickSight |
+
 
